@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <title>www Food Lover.com</title>
+  <link rel="stylesheet" type="text/css" href="style.css"><link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  .font-hero {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+</style>
+
+</head>
+<body class="bg-white-100">
+
+  <!------menu start---->
+  <nav class="bg-gray-300 text-black shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+    <div class="flex items-center space-x-2">
+  <img src="img/22.png" alt="MFH Logo" class="h-10">
+  <span class="text-2xl font-bold">FLR KITCHEN</span>
+</div>
+
+    <div class="hidden md:flex space-x-6 items-center">
+      <a href="#Home" class="hover:text-red-600">Home</a>
+      <a href="#About" class="hover:text-red-600">About</a>
+      <div class="relative group">
+       <button id="servicesBtn"
+    class="hover:text-red-600 flex items-center space-x-1">
+    <span>Services</span>
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"
+      viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+    </svg>
+  </button>
+        <div id="servicesDropdown"  class="absolute hidden group-hover:block bg-white text-black shadow rounded mt-2 w-40">
+          <a href="#Best Seller Menu" class="block px-4 py-2 hover:bg-red-100">Best Seller Menu</a>
+          <a href="#Our Mission" class="block px-4 py-2 hover:bg-red-100">Our Mission</a>
+          <a href="#All Menus" class="block px-4 py-2 hover:bg-red-100">All Menus</a>
+        </div>
+      </div>
+      <a href="#Contact" class="hover:text-red-600">Contact</a>
+    </div>
+    <div class="hidden md:block">
+      <input type="text" placeholder="Search" class="px-2 py-1 rounded text-black focus:outline-none"/>
+    </div>
+    <div class="md:hidden flex items-center">
+      <button id="menuBtn">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round"
+          d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden px-4 pb-4 space-y-2">
+    <a href="#Home" class="block hover:text-red-600">Home</a>
+    <a href="#About" class="block hover:text-red-600">About</a>
+    <div class="space-y-1">
+      <span class="block font-semibold">Services</span>
+      <a href="#Best Seller Menu" class="block pl-4 hover:text-red-600">Best Seller Menu</a>
+      <a href="#Our Mission" class="block pl-4 hover:text-red-600">Our Mission</a>
+      <a href="#All Menus" class="block pl-4 hover:text-red-600">All Menus</a>
+    </div>
+    <a href="#Contact" class="block hover:text-red-600">Contact</a>
+    <input type="text" placeholder="Search" class="mt-2 w-full px-2 py-1 rounded text-black focus:outline-none"/>
+  </div>
+</nav>
+<!------menu end---->
+
+<!---- home start----->
+
+<section 
+  id="Home"class="relative h-screen w-full flex flex-col items-center justify-center bg-center bg-cover text-center px-4" 
+  style="background-image: url('img/37.jpg');">
+  
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/50"></div>
+  
+  <!-- Content -->
+  <div class="relative z-10">
+    <h1 class="text-white text-7xl md:text-9xl font-hero tracking-wide uppercase">
+      FOOD LOVER
+    </h1>
+    <h2 class="text-white text-2xl md:text-3xl mt-4 font-light">
+      Delicious food for everyone
+    </h2><a href="#" 
+         class="inline-block px-6 py-3 bg-gradient-to-r from-orange-500 to-red-600 font-bold rounded-full shadow-lg hover:scale-105 transition-transform mt-4"data-aos="zoom-in">
+          FOLLOW US
+      </a>
+  </div>
+</section>
+
+<!---- home end ----->
+
+<!---- About start----->
+
+<section 
+  id="About"class="relative py-16 bg-center bg-cover text-white" 
+  style="background-image: url('img/21.png');">
+  
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+  
+  <!-- Content -->
+  <div class="relative container mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+    
+    <!-- Left Image -->
+    <div class="md:w-1/2">
+      <img src="img/33.png" alt="About Image" 
+           class="w-full rounded-2xl shadow-lg"data-aos="fade-right">
+    </div>
+    
+    <!-- Right Content -->
+    <div class="md:w-1/2"data-aos="fade-left">
+      <h2 class="text-5xl md:text-6xl font-hero uppercase mb-6">
+        About Us
+      </h2>
+      <p class="text-lg leading-relaxed">
+        We are passionate about bringing delicious and high-quality food to our customers. 
+        Our mission is to serve fresh, healthy, and tasty meals that satisfy your cravings 
+        and make every dining experience memorable. 
+        From locally sourced ingredients to unique recipes, we ensure you get the best taste every time.
+      </p>
+    </div>
+    
+  </div>
+</section>
+
+<!---- About end----->
+
+<!---- Best menu start----->
+
+<section 
+  id="Best Seller Menu"class="relative py-16 bg-center bg-cover text-white min-h-[500px]" 
+  style="background-image: url('img/21.png');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Content -->
+  <div class="relative container mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+
+    <!-- Left Text -->
+    <div class="md:w-1/2 order-2 md:order-1"data-aos="fade-right">
+      <h2 class="text-5xl md:text-6xl font-hero uppercase mb-6">
+        Best Seller Menu
+      </h2>
+      <p class="text-lg leading-relaxed">
+        Discover our most loved dish that keeps our customers coming back for more. 
+        Made with the freshest ingredients and cooked to perfection, 
+        this special menu item represents our passion for flavor and quality. 
+        Taste the excellence that made it our best seller!
+      </p>
+    </div>
+
+    <!-- Right Image -->
+    <div class="md:w-1/2 order-1 md:order-2">
+      <img src="img/24.png" alt="Best Seller Menu" 
+           class="w-full rounded-2xl shadow-lg"data-aos="fade-up">
+    </div>
+    
+  </div>
+</section>
+
+<!---- Best menu end----->
+
+
+<!---- Mission start----->
+
+<section 
+  id="Our Mission"class="relative py-16 bg-center bg-cover text-white" 
+  style="background-image: url('img/25.png');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Content Wrapper -->
+  <div class="relative container mx-auto px-4 flex flex-col md:flex-row items-center">
+
+    <!-- Left Image -->
+    <div class="md:w-1/2 relative z-20 mb-12 md:mb-0">
+      <img src="img/38.png" 
+           class="w-full rounded-lg shadow-2xl relative" alt="Mission Food"data-aos="zoom-in">
+
+      <!-- Wave Divider -->
+      <svg class="absolute right-[-40px] top-0 bottom-0 hidden md:block" 
+           viewBox="0 0 100 100" preserveAspectRatio="none" 
+           width="80" height="100%">
+        <path d="M0,0 C10,50 10,50 0,100 L100,100 L100,0 Z" fill="#00000080"></path>
+      </svg>
+    </div>
+
+    <!-- Right Content -->
+    <div class="md:w-1/2 relative z-10 pl-0 md:pl-12 bg-black/70 p-6 rounded-lg"data-aos="fade-down">
+      <h2 class="text-4xl md:text-5xl font-hero uppercase mb-8">
+        Our Mission
+      </h2>
+      
+      <div class="space-y-6">
+        <!-- 1 -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-red-600 text-xl font-bold">
+            01
+          </div>
+          <p class="text-sm md:text-base">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+        <!-- 2 -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-red-600 text-xl font-bold">
+            02
+          </div>
+          <p class="text-sm md:text-base">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+        <!-- 3 -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-red-600 text-xl font-bold">
+            03
+          </div>
+          <p class="text-sm md:text-base">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+        <!-- 4 -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-red-600 text-xl font-bold">
+            04
+          </div>
+          <p class="text-sm md:text-base">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---- Mission end----->
+
+
+
+<!---- all menu start----->
+
+<section 
+ id="All Menus"class="relative py-16 bg-center bg-cover text-white" 
+  style="background-image: url('img//25.png');">
+  
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+  
+  <!-- Content -->
+  <div class="relative container mx-auto px-4 flex flex-col md:flex-row gap-12">
+    
+    <!-- Left Content -->
+    <div class="md:w-1/3 mt-12"data-aos="fade-right">
+      <h2 class="text-4xl md:text-5xl font-hero uppercase mb-4 leading-tight">
+        All Menus<br>In Our<br>Restaurant
+      </h2>
+      <div class="w-16 h-[2px] bg-orange-500 mb-6"></div>
+      <p class="text-gray-200 mb-6">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+      <a href="#" 
+         class="inline-block px-6 py-3 bg-gradient-to-r from-orange-500 to-red-600 font-bold rounded-full shadow-lg hover:scale-105 transition-transform"data-aos="zoom-in">
+         More Menu
+      </a>
+    </div>
+    
+    <!-- Right Menu Grid -->
+    <div class="md:w-2/3 grid grid-cols-2 md:grid-cols-3 gap-6"data-aos="fade-left">
+      <div class="relative group">
+        <img src="img/29.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 1">
+      </div>
+      <div class="relative group">
+        <img src="img/27.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 2">
+      </div>
+      <div class="relative group">
+        <img src="img/28.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 3">
+      </div>
+      <div class="relative group">
+        <img src="img/30.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 4">
+      </div>
+      <div class="relative group">
+        <img src="img/34.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 5">
+      </div>
+      <div class="relative group">
+        <img src="img/32.jpg" class="w-full rounded-lg transform group-hover:scale-105 transition-transform duration-300" alt="Menu Item 6">
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<!---- all menu end----->
+
+
+<!---- Contact start----->
+
+<section 
+ id="Contact"class="relative py-16 bg-center bg-cover text-white" 
+  style="background-image: url('img/21.png');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Content -->
+  <div class="relative container mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+    
+    <!-- Left Image -->
+    <div class="md:w-1/2"data-aos="fade-right">
+      <img src="img/36.png" 
+           alt="Contact Image" 
+           class="w-full rounded-lg shadow-2xl">
+    </div>
+    
+    <!-- Right Contact Info -->
+    <div class="md:w-1/2 space-y-6"data-aos="fade-left">
+      <h2 class="text-4xl md:text-5xl font-hero uppercase mb-6">
+        Contact Us
+      </h2>
+      <div class="w-16 h-[2px] bg-orange-500 mb-6"></div>
+      
+      <!-- Phone -->
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-orange-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M3 5a2 2 0 012-2h2.28a2 2 0 011.789 1.106l1.26 2.523a2 2 0 01-.45 2.333L8.12 10.88a16.001 16.001 0 006.001 6.001l1.918-1.759a2 2 0 012.333-.45l2.523 1.26A2 2 0 0121 18.72V21a2 2 0 01-2 2h-1C9.163 23 3 16.837 3 9V5z" />
+          </svg>
+        </div>
+        <span class="text-lg">+123-456-7890</span>
+      </div>
+      
+      <!-- Website -->
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-orange-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M12 4v16m8-8H4" />
+          </svg>
+        </div>
+        <a href="https://www.reallygreatsite.com" class="text-lg hover:text-orange-400 transition">
+          www.reallygreatsite.com
+        </a>
+      </div>
+      
+      <!-- Email -->
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-orange-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M16 12l-4-4-4 4m0 0l4 4 4-4m-4 4V8" />
+          </svg>
+        </div>
+        <a href="mailto:hello@reallygreatsite.com" class="text-lg hover:text-orange-400 transition">
+          hello@reallygreatsite.com
+        </a>
+      </div>
+      
+      <!-- Address -->
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-orange-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" 
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M17.657 16.657L13.414 12.414a2 2 0 00-2.828 0l-4.243 4.243a8 8 0 1111.314 0z" />
+          </svg>
+        </div>
+        <span class="text-lg">123 Anywhere St., Any City, ST 12345</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---- Contact end----->
+
+
+
+<!----footer start----->
+
+
+<footer class="bg-black text-gray-300 py-10">
+  <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Logo & About -->
+    <div>
+      <h2 class="text-2xl font-bold text-white mb-4">Food Love</h2>
+      <p class="text-gray-400 text-sm">
+        Bringing you the best quality food with love and care. 
+        Fresh ingredients, unique taste, and an unforgettable dining experience.
+      </p>
+    </div>
+    
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-xl text-white font-semibold mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-orange-500 transition">Home</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">About</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Menu</a></li>
+        <li><a href="#" class="hover:text-orange-500 transition">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-xl text-white font-semibold mb-4">Contact</h3>
+      <ul class="space-y-2 text-sm">
+        <li>Phone: +123-456-7890</li>
+        <li>Email: hello@reallygreatsite.com</li>
+        <li>Address: 123 Anywhere St, Any City</li>
+      </ul>
+    </div>
+    
+    <!-- Social Links -->
+    <div>
+      <h3 class="text-xl text-white font-semibold mb-4">Follow Us</h3>
+      <div class="flex space-x-4">
+        <a href="#" class="hover:text-orange-500 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22.46 6c-.77.35-1.6.59-2.46.7a4.3 4.3 0 0 0 1.88-2.38 8.48 8.48 0 0 1-2.7 1.03A4.25 4.25 0 0 0 11.1 8.5 12.07 12.07 0 0 1 3 4.6a4.24 4.24 0 0 0 1.32 5.66 4.21 4.21 0 0 1-1.93-.53v.05c0 2 1.42 3.67 3.3 4.05a4.29 4.29 0 0 1-1.92.07 4.26 4.26 0 0 0 3.98 2.95 8.53 8.53 0 0 1-5.28 1.82A8.83 8.83 0 0 1 2 18.4a12.06 12.06 0 0 0 6.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.38-.01-.57A8.68 8.68 0 0 0 24 5.3a8.5 8.5 0 0 1-2.54.7z"/>
+          </svg>
+        </a>
+        <a href="#" class="hover:text-orange-500 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2.04c-5.5 0-10 4.47-10 10 0 4.42 3.59 8.1 8.22 8.89v-6.3H7.9v-2.59h2.32V9.83c0-2.28 1.35-3.55 3.43-3.55.99 0 2.03.18 2.03.18v2.23H14.3c-1.23 0-1.62.77-1.62 1.55v1.86h2.77l-.44 2.59h-2.33v6.3c4.63-.78 8.22-4.47 8.22-8.89 0-5.53-4.5-10-10-10z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    
+  </div>
+  
+  <!-- Bottom -->
+  <div class="mt-10 text-center text-gray-500 text-sm">
+    © 2025 Food Love. All Rights Reserved.
+  </div>
+</footer>
+
+<!----footer end----->
+
+
+
+
+<script>
+  const btn = document.getElementById('servicesBtn');
+  const dropdown = document.getElementById('servicesDropdown');
+
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dropdown.classList.toggle('hidden'); // toggle করে খোলে/বন্ধ করে
+  });
+
+  // বাইরে ক্লিক করলে dropdown বন্ধ হবে
+  document.addEventListener('click', (e) => {
+    if (!btn.contains(e.target) && !dropdown.contains(e.target)) {
+      dropdown.classList.add('hidden');
+    }
+  });
+</script>
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+  document.getElementById('menuBtn').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
